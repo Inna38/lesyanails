@@ -1,0 +1,178 @@
+.manicure_price_container,
+.pedicure_price_container {
+  max-width: 1600px;
+  padding: 0 1px;
+}
+
+.pedicure_price_container {
+  margin-left: auto;
+}
+
+.manicure_price_row,
+.pedicure_price_row {
+  display: flex;
+  align-items: center;
+  gap: 0px;
+}
+
+.price_item_header {
+  display: flex;
+  align-items: baseline;
+  gap: 12px;
+}
+
+.price_item_header h4 {
+  white-space: nowrap;
+  font-weight: 500;
+  margin-bottom: -5px;
+}
+
+.price_item_header .line {
+  flex-grow: 1;
+  height: 1px;
+  background-color: var(--text-color);
+}
+
+.price_item_header span {
+  font-family: "Cormorant Garamond", serif;
+  white-space: nowrap;
+  font-size: 36px;
+  font-style: italic;
+  font-weight: 600;
+  color: var(--color-gold);
+}
+
+.price_item {
+  margin-bottom: 35px;
+}
+
+.price_item p {
+  margin: -7px 0;
+}
+
+.manicure_price img,
+.pedicure_price img {
+  width: 100%;
+  height: 940px;
+  filter: brightness(0.8);
+}
+
+@media screen and (max-width: 1400px) {
+  .manicure_price_container,
+  .pedicure_price_container {
+    padding: 0 0;
+  }
+  .pedicure_price_container {
+    margin-left: 0;
+  }
+}
+
+@media screen and (max-width: 1200px) {
+  .manicure_price img,
+  .pedicure_price img {
+    object-fit: cover;
+  }
+}
+
+@media screen and (max-width: 991px) {
+  .manicure_price,
+  .pedicure_price {
+    align-items: start;
+  }
+}
+
+/* ================MANICURE PRICE================= */
+.manicure_price_right {
+  margin-left: 50px;
+}
+
+.manicure_price_left {
+  width: 60%;
+}
+
+@media screen and (max-width: 991px) {
+  .manicure_price_left {
+    width: 90%;
+  }
+  .manicure_price img {
+    height: 1040px;
+  }
+}
+
+@media screen and (max-width: 767px) {
+  .manicure_price_row {
+    flex-direction: column;
+  }
+  .manicure_price img {
+    height: 400px;
+  }
+  .manicure_price_left {
+    width: 100%;
+  }
+  .manicure_price_right {
+    padding-bottom: 60px;
+  }
+}
+
+@media screen and (max-width: 500px) {
+  .manicure_price_right {
+    margin-left: 30px;
+  }
+}
+
+/* ================PEDICURE PRICE================= */
+.pedicure_price_left {
+  margin-left: 40px;
+}
+
+.pedicure_price_right {
+  width: 60%;
+}
+
+@media screen and (max-width: 1400px) {
+  .pedicure_price_left {
+    margin-left: 40px;
+  }
+  .pedicure_price_right img {
+    height: 960px;
+  }
+}
+
+@media screen and (max-width: 1200px) {
+  .pedicure_price_right {
+    margin-left: 0px;
+  }
+
+  .pedicure_price_left {
+    margin-left: 20px;
+  }
+}
+
+@media screen and (max-width: 991px) {
+  .pedicure_price_right {
+    width: 90%;
+  }
+}
+
+@media screen and (max-width: 767px) {
+  .pedicure_price_row {
+    flex-direction: column;
+  }
+  .pedicure_price_right img {
+    height: 400px;
+    object-position: bottom;
+  }
+  .pedicure_price_right {
+    width: 100%;
+  }
+  .pedicure_price_left {
+    margin-left: 50px;
+    padding-bottom: 60px;
+  }
+}
+
+@media screen and (max-width: 500px) {
+  .pedicure_price_left {
+    margin-left: 30px;
+  }
+}

@@ -1,0 +1,148 @@
+.header_container {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.nav_list {
+  display: flex;
+}
+
+.nav_list li {
+  font-size: 1.6em;
+  padding: 12px;
+  cursor: pointer;
+  transition: all 0.3s ease-in-out;
+  border-bottom: 1px solid transparent;
+}
+
+.nav_list li:hover {
+  border-bottom: 1px solid var(--hover-color);
+  transform: translateY(-2px);
+  color: var(--hover-color);
+}
+
+.nav_list li:not(:first-child) {
+  margin-left: 20px;
+}
+
+.social_list {
+  display: flex;
+}
+
+.social_list img {
+  width: 40px;
+  height: 40px;
+}
+.social_list li:not(:first-child) {
+  margin-left: 20px;
+}
+
+.header_mobile {
+  display: none;
+}
+
+@media screen and (max-width: 991px) {
+  .header {
+    display: none;
+  }
+
+  .header_mobile {
+    display: block;
+    width: 100%;
+    background: var(--color-main-block-1);
+    height: 60px;
+    line-height: 60px;
+    padding-top: 20px;
+  }
+
+  .hamburger {
+    background: none;
+    position: absolute;
+    top: 0;
+    right: 0;
+    line-height: 45px;
+    padding: 5px 15px 0px 15px;
+    color: var(--btn-color);
+    border: 0;
+    font-size: 2.4em;
+    font-weight: bold;
+    cursor: pointer;
+    outline: none;
+    z-index: 10;
+    padding-top: 30px;
+  }
+
+  .hamburger:hover {
+    background: transparent;
+  }
+
+  .cross {
+    background: none;
+    position: absolute;
+    top: 0px;
+    right: 0;
+    padding: 7px 15px 0px 15px;
+    color: var(--btn-color);
+    border: 0;
+    font-size: 4em;
+    line-height: 65px;
+    font-weight: bold;
+    cursor: pointer;
+    outline: none;
+    z-index: 10;
+    padding-top: 30px;
+  }
+  .cross:hover {
+    background: transparent;
+  }
+
+  .menu {
+    position: absolute;
+    top: 100px;
+    left: 0;
+    width: 100%;
+    height: calc(100vh - 100px);
+    max-height: 100vh;
+    background: var(--color-main-block-1);
+    overflow-y: auto;
+    z-index: 1000;
+    text-align: center;
+    font-size: 12px;
+    padding: 40px 0;
+  }
+
+  .menu li {
+    width: 100px;
+    margin: 0 auto;
+    padding: 2px 0 2px 0;
+    transition: all 0.3s ease-in-out;
+    border-bottom: 1px solid transparent;
+  }
+
+  .social_list {
+    width: 100px;
+    justify-content: center;
+    margin: 0 auto;
+  }
+
+  .social_list li {
+    margin-top: 30px;
+    margin-left: -4px;
+  }
+
+  .menu li:not(.social_list li):hover {
+    padding: 2px 0 2px 0;
+    cursor: pointer;
+
+    border-bottom: 1px solid var(--hover-color);
+    transform: translateY(-2px);
+    color: var(--hover-color);
+  }
+
+  .menu a {
+    margin: 0 auto;
+    font-size: 1.4em;
+    color: var(--subtext-color);
+  }
+}

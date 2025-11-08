@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://lesyanails.netlify.app/sitemap.xml
