@@ -6,12 +6,15 @@
   --hover-color: #bc6977;
 
   --color-white: #ffffff;
-  --color-dark-text: #6b4f4f;
-  --color-gold: #f3d78a;
+  /* --color-dark-text: #6b4f4f; */
+  --color-gold: #fb9475;
 
   --color-main-block-1: #f8f4f0;
   --color-main-block-2: #f9f9fa;
-  --footer-color: #2b2b45;
+  /* --footer-color: #2b2b45; */
+  /* --footer-color: #f3d4cc; */
+  --footer-color: #e6d7d3;
+    /* --footer-color: #4a3f4f; */
 
   --title-color: #2b2b45;
   --subtext-color: #38334f;
@@ -136,8 +139,8 @@ section:not(
 }
 
 .logo {
-  width: 130px;
-  height: 120px;
+  width: 170px;
+  height: 100px;
 }
 
 .centr_container {
@@ -234,12 +237,12 @@ section:not(
   }
 }
 
-@media screen and (max-width: 1000px) {
+/* @media screen and (max-width: 1000px) {
   .logo {
     width: 100px;
     height: 90px;
   }
-}
+} */
 
 @media screen and (max-width: 1200px) {
   .swiper-pagination {
