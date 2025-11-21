@@ -281,6 +281,16 @@
   margin-bottom: 40px;
 }
 
+.about_contact span{
+  transition: all 0.3s ease-in-out;
+}
+
+.about_contact span:hover {
+  border-bottom: 1px solid var(--hover-color);
+  transform: translateY(-2px);
+  color: var(--hover-color);
+}
+
 .about_phone {
   font-size: 18px;
   color: var(--color-gold);
@@ -724,6 +734,13 @@
   line-height: 1;
   font-weight: 300;
   color: var(--text-color);
+  transition: all 0.3s ease-in-out;
+}
+
+.contacts_item_footer span:hover {
+  border-bottom: 1px solid var(--hover-color);
+  transform: translateY(-2px);
+  color: var(--hover-color);
 }
 
 .contacts_item_address span {
